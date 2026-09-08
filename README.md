@@ -1,58 +1,24 @@
 # 👋 Hi, I'm Den Hafiz
 
-- 🎓 Master’s graduate in **Science (Artificial Intelligence)**  
-- 🧠 Physics background with a growing interest in software development and automation  
-- 🌱 Enthusiastic about **free and open-source software (FOSS)** and building practical tools  
-- 📫 Reach me: den.m.hafiz@gmail.com | [GitHub](https://github.com/DenHafiz69)
+**Production Incident Engineer | Aspiring DevOps Engineer**  
+Specializing in cloud infrastructure, Terraform, pipeline reliability, and observability.
+
+- 🔭 **Currently:** Incident Engineer at WeVision LLC, managing enterprise ETL pipeline triage and observability.
+- ☁️ **Cloud & IaC:** Terraform, AWS (Lambda, RDS PostgreSQL, S3, CloudWatch, Kinesis), Linux, Bash, Docker.
+- 📊 **Observability & Operations:** Datadog, Grafana, Loki Logs, PagerDuty, Git/GitHub, Jira.
+- 🎓 **Education:** M.Sc. & B.Sc. in Physics — International Islamic University Malaysia.
 
 ---
 
-## 🔧 Featured Projects
+### 🚀 Featured Project
 
-### **ExpenTrax – Telegram Expense Tracker Bot**  
-A Python-based bot to **track expenses and income**, generate summaries, export CSV reports, and manage budgets—all via Telegram.  
-Key features:
-- Add and categorize transactions  
-- View monthly or yearly financial summaries  
-- Export data and customize settings  
-- Simple `.env` setup and `pip install -r requirements.txt`  
-
-➡️ [View on GitHub »](https://github.com/DenHafiz69/expentrax)
+**[Expentrax – Serverless Finance Telegram Bot](https://github.com/DenHafiz69/expentrax-telegram)**  
+Event-driven, serverless expense tracking platform on AWS provisioned with Terraform, featuring AWS Lambda, API Gateway, Amazon RDS (PostgreSQL), and Secrets Manager.
 
 ---
 
-## 🧰 Tools & Skills
+### 📬 Connect
 
-- **Languages:** Python, Shell scripting, LaTeX  
-- **Libraries:** BeautifulSoup, Pandas, Matplotlib, Tensorflow
-- **Tech Interests:** Automation, Web Scraping, Data Analysis, System Design  
-- **Other:** Telegram Bot API, Git, Jupyter
-
----
-
-## 🚀 What I'm Doing Now
-
-- Enhancing *Expentrax* to include budget tracking and reporting features  
-- Exploring more Python automation workflows  
-- Learning backend web development (FastAPI, PostgreSQL, etc.)
-
----
-
-## 📊 GitHub Overview
-
-- 🗂️ Projects: `expentrax`, `iium-thesis`  
-- 🌟 Exploring & contributing to tools I find useful  
-- 🛠️ Always tinkering with scripts to simplify everyday problems
-
----
-
-## 📬 Let’s Connect
-
-| Platform   | Link |
-|------------|------|
-| GitHub     | [DenHafiz69](https://github.com/DenHafiz69) |
-| Email      | den.m.hafiz@gmail.com |
-
----
-
-> “Writing code I’ll regret tomorrow.”  
+[![Website](https://img.shields.io/badge/Website-denhafiz.my-blue?style=flat-square)](https://denhafiz.my)
+[![GitHub](https://img.shields.io/badge/GitHub-DenHafiz69-black?style=flat-square&logo=github)](https://github.com/DenHafiz69)
+[![Email](https://img.shields.io/badge/Email-den.m.hafiz%40gmail.com-red?style=flat-square&logo=gmail)](mailto:den.m.hafiz@gmail.com)
