@@ -2,4 +2,4 @@
 
 Incident Engineer.
 
-Mostly spending my time on [nedays.dev](https://nedays.dev) — my website building business.
+Mostly spending my time on my website building business, [nedays.dev](https://nedays.dev).
